@@ -1,0 +1,22 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="home-container text-center mt-5">
+    <h1 class="display-4">Welcome to TechSolutions</h1>
+    <p class="lead mt-3">
+        Secure Customer Data Management System
+    </p>
+
+    <hr class="my-4" />
+
+    <p>
+        Use this application to manage customer information securely and efficiently.
+    </p>
+
+    <a class="btn btn-primary btn-lg mt-3"
+       asp-controller="Customers"
+       asp-action="Index">
+        Manage Customers
+    </a>
+</div>
